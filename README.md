@@ -1,33 +1,10 @@
-<div align="center"> <img src="./qa-profile-banner.svg" alt="Mehtab Ali — Quality Engineering and Test Automation" width="100%" />
+<div align="center"> <img src="https://github.com/MehtabAli-81.png" width="120" height="120" alt="Mehtab Ali" />
 
+MEHTAB ALI
 
+SOFTWARE QUALITY ASSURANCE ENGINEER · TEST AUTOMATION · COMPUTER SCIENCE
 
-<a href="https://github.com/MehtabAli-81"><img src="https://img.shields.io/badge/OPEN_TO-QUALITY_ENGINEERING_ROLES-48E0B2?style=for-the-badge&labelColor=07111F" alt="Open to quality engineering roles" /></a>
-<a href="mailto:engineer.mehtabali81@gmail.com"><img src="https://img.shields.io/badge/LET'S_BUILD-RELIABLE_SOFTWARE-2CA4FF?style=for-the-badge&labelColor=07111F" alt="Contact Mehtab Ali" /></a>
-
-</div>
-
-
-
-Hello, I'm Mehtab Ali
-
-
-Software Quality Assurance Engineer focused on turning requirements into confidence, test cases into insight, and repeatable checks into reliable releases.
-
-I am a final-year Computer Science student at the University of Sindh and an aspiring quality engineer who enjoys working at the intersection of software testing, automation, and delivery. My current focus is building maintainable end-to-end test automation frameworks with Java, object-oriented programming, Selenium WebDriver, and TestNG.
-
-I believe quality is not a final checkpoint. It is a continuous engineering practice: understand the risk, design the right test, automate what should be repeatable, investigate what fails, and communicate the result clearly.
-
-<div align="center">
-
-
-
-
-
-
-
-
-
+Building confidence into every release.
 
 
 
@@ -50,106 +27,69 @@ I believe quality is not a final checkpoint. It is a continuous engineering prac
 
 </div>
 
-The Quality Engineering Loop
+
+
+
+About
+
+I am a Software Quality Assurance Engineer and final-year Computer Science student at the University of Sindh. I am focused on creating dependable software through disciplined testing, maintainable automation, API validation, database checks, and clear defect communication.
+
+My current engineering work centers on Java, object-oriented programming, Selenium WebDriver, TestNG, and Maven. I am also developing stronger CI/CD testing practices with Jenkins and learning how to make automation frameworks more scalable, observable, and useful to delivery teams.
+
+
+Quality is not a final checkpoint. It is the engineering habit of understanding risk, testing what matters, automating what is repeatable, and learning from every failure.
+
+What I Bring
+
+Capability
+Practical focus
+UI test automation
+Reusable Selenium WebDriver tests using Java, OOP, TestNG, and Maven.
+Manual and functional testing
+Requirements analysis, test scenarios, test execution, regression testing, and exploratory thinking.
+API testing
+Request validation, response checks, negative scenarios, and Postman-based collections.
+Database testing
+SQL queries and application-data validation across MySQL, Oracle, and SQL Server.
+Defect management
+Clear reproduction steps, impact analysis, evidence, and Jira-based tracking.
+Quality processes
+SDLC, STLC, Agile/Scrum collaboration, and continuous improvement.
+
+
+
+
+My Quality Engineering Model
 
 Plain Text
 
 
-Understand the risk  →  Design the test  →  Automate the repeatable  →  Validate the data  →  Learn from failure
-        ↑                                                                                         ↓
-        └────────────────────────────── Improve the product and the process ──────────────────────┘
+       DISCOVER                 DESIGN                  PROVE                  IMPROVE
+  Understand the risk  →  Build the right test  →  Validate the result  →  Strengthen the system
+          ↑                                                                                 ↓
+          └────────────────────── Learn from failures and feedback ────────────────────────┘
 
 
 
-Capability
-How I approach it
-Test strategy
-Translate requirements into meaningful scenarios, positive and negative cases, and risk-based coverage.
-UI automation
-Build readable, reusable Selenium tests with Java, OOP principles, TestNG, and Maven.
-API validation
-Use Postman to verify endpoints, response behavior, data contracts, and failure paths.
-Database testing
-Validate application state and data integrity with SQL across MySQL, Oracle, and SQL Server.
-Defect lifecycle
-Document reproducible issues, communicate impact clearly, and track resolution through Jira.
-Continuous quality
-Explore Jenkins and CI/CD integrations so feedback reaches the team earlier.
+Engineering Principles
 
+Clarity over cleverness. Tests should explain the behavior they protect. Maintainability over test-count vanity. A smaller, stable, readable suite is more valuable than a large brittle suite. Evidence over assumption. Logs, assertions, API responses, database state, and reproducible steps make quality visible. Shift feedback left. The earlier a risk is discovered, the easier it is to solve.
 
-
-
-Focus Areas
-
-<div align="center">
-
-AUTOMATION
-API QUALITY
-DATA CONFIDENCE
-DELIVERY
-Selenium + Java
-Postman
-SQL validation
-Jenkins + Maven
-TestNG
-Contract thinking
-MySQL / Oracle
-Git workflows
-Framework design
-Negative testing
-SQL Server
-Agile / Scrum
-
-
-
-
-</div>
-
-Featured Work
-
-
-This section is intentionally structured around evidence. Replace the placeholders below with your strongest repositories; a premium profile should point visitors toward real work rather than only describing skills.
-
-Repository
-What it should demonstrate
-Status
-selenium-automation-framework
-Maintainable Java + Selenium + TestNG framework architecture, reporting, and reusable test components.
-Add repository link
-api-testing-collection
-Postman collections covering happy paths, validation, authorization, and negative API scenarios.
-Add repository link
-qa-engineering-playbook
-Test strategy, test-case design, defect reports, SQL checks, and quality documentation.
-Add repository link
-
-
-
-
-<!--
-When your project repositories are ready, replace the three links above with exact URLs and change "Add repository link" to a short evidence-based result, for example:
-"25+ automated scenarios" or "CI-ready test suite". Only include metrics you can verify.
--->
-
-My Engineering Principles
-
-Clarity beats cleverness. A test should explain what it protects and why it matters. Automation should reduce uncertainty, not create maintenance debt. Reusable design, stable locators, useful reporting, and meaningful assertions matter more than a large test count. A failure is information. The goal is not to hide red builds; it is to make failures fast to understand and act on.
-
-Current Learning Roadmap
+Current Focus
 
 Now
 Next
-Long term
-Strengthening Java-based UI automation and TestNG framework design.
-Integrating automated tests into CI/CD pipelines with Jenkins and improving reporting.
-Growing into a quality engineer who can influence testing strategy across the delivery lifecycle.
+Direction
+Java-based Selenium and TestNG framework design
+Jenkins CI/CD integration and reporting
+Grow into a quality engineer who contributes to testing strategy, not only test execution
 
 
 
 
-Technology Palette
+Technology Stack
 
-Languages, Databases, and Runtime Tools
+Languages and Data
 
 
 
@@ -206,7 +146,7 @@ Languages, Databases, and Runtime Tools
 
 
 
-Quality, Delivery, and Collaboration
+Testing and Delivery
 
 
 
@@ -281,9 +221,9 @@ Quality, Delivery, and Collaboration
 
 
 
-GitHub in Motion
+Selected Work
 
-GitHub already provides a native contribution graph on the profile page. To keep this README reliable and fast-loading, this version avoids third-party statistics images that can intermittently return 404 or 503 errors. Your public repositories, pinned projects, contribution graph, and activity now remain the source of truth.
+My strongest repositories should be visible here as evidence of how I design tests, structure frameworks, validate data, and communicate quality.
 
 <div align="center">
 
@@ -306,13 +246,42 @@ GitHub already provides a native contribution graph on the profile page. To keep
 
 
 
-</div>
+</div> <!--
+After creating or polishing projects, add them here using this format:
 
-Let's Connect
+### Selenium Automation Framework
+A maintainable Java + Selenium + TestNG framework with reusable components, reporting, and CI-ready execution.
 
-If you are interested in software quality, test automation, API testing, or building a stronger engineering process, I would be glad to connect.
+[View repository →](YOUR_REPOSITORY_URL)
+
+Only add measurable results when they are true and verifiable.
+-->
+
+Ask Me About
+
+SDLC and STLC, test-case design, manual testing, Selenium automation, API testing with Postman, SQL validation, Jira defect tracking, Agile/Scrum collaboration, and converting repeatable manual checks into maintainable automated tests.
+
+Connect
 
 <div align="center">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -361,11 +330,10 @@ If you are interested in software quality, test automation, API testing, or buil
 Quality is a habit. Automation is leverage. Reliable delivery is the goal.
 
 </div> <!--
-SETUP CHECKLIST
-1. Add qa-profile-banner.svg to the root of your profile repository.
-2. Confirm that the repository name is exactly MehtabAli-81/MehtabAli-81.
-3. Replace the three Featured Work placeholder links with real repository URLs; they currently point to your profile as temporary placeholders.
-4. Replace the LinkedIn, Facebook, and Mastodon destinations with exact profile slugs if needed.
-5. Remove any technology badge that does not represent your current working ability.
+IMPORTANT:
+1. Save this file as README.md in the repository named exactly MehtabAli-81/MehtabAli-81.
+2. No second image file is required. The profile photo uses your public GitHub avatar URL.
+3. Confirm the LinkedIn, Facebook, and Mastodon URLs point to your exact accounts.
+4. Pin your three strongest repositories on GitHub; that is what visitors will see as your proof of work.
 -->
 
