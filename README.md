@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./qa-banner.png" alt="Quality engineering and test automation visual banner" width="100%" />
+<img src="./profile-banner.jpeg" alt="Quality engineering and test automation visual banner" width="100%" />
 
 # Mehtab Ali
 
@@ -115,8 +115,8 @@ Selenium automation with Java, TestNG framework design, manual and functional te
 
 <!--
 SETUP:
-1. Upload this README.md and qa-banner.png together to the root of MehtabAli-81/MehtabAli-81.
-2. The banner is a generated, non-personal Canva-style visual; no personal photo is used.
+1. Upload this README.md and profile-banner.jpeg together to the root of MehtabAli-81/MehtabAli-81.
+2. The banner is the custom profile image supplied by Mehtab Ali.
 3. The logos are functional Shields.io technology badges.
 4. Verify the social URLs, especially LinkedIn, Facebook, and Mastodon, before publishing.
 5. Pin your strongest repositories so visitors can see real evidence of your work.
